@@ -1,0 +1,15 @@
+{
+  "appTitle": "Habit Wallet Lite",
+  "transactions": "Transactions",
+  "monthlySummary": "Monthly Summary",
+  "addTransaction": "Add Transaction",
+  "editTransaction": "Edit Transaction",
+  "categoryBreakdown": "Category Breakdown",
+  "@items": {
+    "description": "Plural example",
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "items": "{count, plural, one{1 item} other{{count} items}}"
+}

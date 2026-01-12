@@ -1,0 +1,9 @@
+{
+  "appTitle": "ஹாபிட் வாலெட் லைட்",
+  "transactions": "பரிவர்த்தனைகள்",
+  "monthlySummary": "மாதச் சுருக்கம்",
+  "addTransaction": "பரிவர்த்தனை சேர்க்க",
+  "editTransaction": "பரிவர்த்தனை திருத்தம்",
+  "categoryBreakdown": "வகை வாரியாக",
+  "items": "{count, plural, one{1 உருப்பு} other{{count} உருப்புகள்}}"
+}
